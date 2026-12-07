@@ -1,0 +1,66 @@
+{
+  "mine_unsigned_tail_pilot.py": {
+    "sha256": "819c3c5d0b3c511dba2ef54d22a8befd683255310bae75ccab6766e831c53eb6",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_unsigned_tail_pilot.py"
+  },
+  "mine_subtract_first.py": {
+    "sha256": "6463e169e9e3747e8f56a21352d86e5f687a1e0a364e392f7d6ba6b604ab3852",
+    "frozen_source": "audit_sources/backup48/artifacts/D25_COMPLEMENT100_FIT_V3.sources/scripts/mine_subtract_first.py"
+  },
+  "mine_scaffolded_arithmetic.py": {
+    "sha256": "f63ffc0c8ec903235a0a1dd634832b581cfa5de74658acd1561ab67552fd4c19",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_scaffolded_arithmetic.py"
+  },
+  "mine_fresh_columns.py": {
+    "sha256": "faf1e3b0b2ad8eda4571d29843a8af862455051971c10f0e6faeb16825a022a8",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_fresh_columns.py"
+  },
+  "mine_four_fact_horner.py": {
+    "sha256": "8babb35c8d770b91c5c4ff3fc4448ea90bb94251de58f17611f01d58ee6ad401",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_four_fact_horner.py"
+  },
+  "mine_complement100_pilot.py": {
+    "sha256": "20f8b509d762fc104af99f7b0092104e103e74716ce3c27c62fddcb4e05015ff",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_complement100_pilot.py"
+  },
+  "mine_complement100_full.py": {
+    "sha256": "92dd9c75dacacdcf2653974cb26d0e27775fe736e4c4a59f2bb9826b0264bd2b",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_complement100_full.py"
+  },
+  "mine_column_scratchpad.py": {
+    "sha256": "0828303e69f9dd72f77de73dfdad4ac4e6987114e794b3db691d77aa99f173c3",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_column_scratchpad.py"
+  },
+  "mine_block100_pilot.py": {
+    "sha256": "20244d3f154ff09c9e133f9d881a11022cbbe425b29821f6ce00d1ad1834fd1f",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_block100_pilot.py"
+  },
+  "confirmation_inputs.py": {
+    "sha256": "6d417926903748eff0f0f3644edcd597c442d713f95cdd690b67bc81c4fc83de",
+    "frozen_source": "audit_sources/backup48/artifacts/D25_COMPLEMENT100_FIT_V3.sources/scripts/confirmation_inputs.py"
+  },
+  "collect_v4_confirmation.py": {
+    "sha256": "ea08f00f3f64657e5ea76154051712b263427d610cdc3646e7b6e0e57813a7b4",
+    "frozen_source": "audit_sources/backup48/artifacts/D25_COMPLEMENT100_FIT_V3.sources/scripts/collect_v4_confirmation.py"
+  },
+  "build_fresh_research_split.py": {
+    "sha256": "2399a5913640cf82e99e4ebf9c562ea0a7c9363f06cba9958be81e5cd3b807aa",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/build_fresh_research_split.py"
+  },
+  "assay_conditional_signal.py": {
+    "sha256": "c55b5066c7887dfaec775bd7e6e3386c4280873bcd40bbb98f22c8ae83a07e79",
+    "frozen_source": "audit_sources/backup48/artifacts/D25_COMPLEMENT100_FIT_V3.sources/scripts/assay_conditional_signal.py"
+  },
+  "mine_scaffolded_other_forms.py": {
+    "sha256": "630958e3778b5fbc4aa59aa2bc0a1da87171eead226685c4dff443fb22682260",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/mine_scaffolded_other_forms.py"
+  },
+  "build_verified_scaffold_recipe.py": {
+    "sha256": "4341b9a8f0e68d53a16e7c1ccf31c7b8ba1422e4707370d124f6efafb7082759",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/build_verified_scaffold_recipe.py"
+  },
+  "build_complement100_recipe.py": {
+    "sha256": "5702f76322ed6adac8a356a2faff9cc8970f75e1a22e6e3283869a9699beff56",
+    "frozen_source": "audit_sources/backup48/artifacts/D26_COMPLEMENT100_COMPOSITE_FIT_V3.sources/scripts/build_complement100_recipe.py"
+  }
+}

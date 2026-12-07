@@ -1,0 +1,93 @@
+{
+  "archive": "artifacts/releases/V10_E161_COMPLEMENT.zip",
+  "archive_sha256": "a1866ad85363ada7b53d5afb935ec4757d687a302685413c41ab01a003a71a34",
+  "candidate": "artifacts/candidates/V10_E161_COMPLEMENT",
+  "files": {
+    "README.md": "27147f51fdbafbbd755696a1fe2549b82eaaded3516e00748ce766fc3c592424",
+    "adapter_config.json": "7e868005417d804928ae7fbf43e9a71f6806aef7f33b1246630f823c5b4dd814",
+    "adapter_model.safetensors": "cc4aaed3e491d4780e5e3c6be7270130e64a2176547f2d779d34ffe69d49b35d",
+    "artifact.json": "bff220eb0dc91d870eee0627f9eb439fd09b5a39ad7b8c79b975aafc204af93c",
+    "existing_submission/completions.jsonl": "505c52044a161771a92923f178ef3379a1628afe8d304ea1e57bdb56318c63a2",
+    "existing_submission/exact_export_script.py": "53db9e29737acb252f85450ec386ee5a115acbd32750dfc251c65c5c4c2ff931",
+    "existing_submission/invocation.json": "59dfedb4268f65200adb791f127a9ea329f200663b1e35ac68d1e28470cc6e7f",
+    "existing_submission/metadata.json": "4fb2f65e398363d528899407821d5a26b6c3f572d10334918a420428ceacc09c",
+    "existing_submission/predictions.csv": "7369b2651eb0bcaa64a933c2208df179a40fa54773514579690df08cbd6c6e17",
+    "existing_submission/submission.csv": "7369b2651eb0bcaa64a933c2208df179a40fa54773514579690df08cbd6c6e17",
+    "existing_submission/verification.json": "6c29a6756111c2b7a01cc09a4b3785259af689057085e4c5b7b6187eb8ad0d8e",
+    "experiment_config.json": "e0bbc3a5e45f7ff1b912c8474755c057747d6a5f2850d413a98241c457ccabe1",
+    "inference_source/grpo_project/__init__.py": "cd7360c59a5f735df7b4e3f37de59861ddab5ca5f83aa3904d71b366268a9377",
+    "inference_source/grpo_project/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "inference_source/grpo_project/arithmetic_progress.py": "000a9ef5fb1312d45827821a0c2f9937f50069b7e138c8099a4a60f552ca211e",
+    "inference_source/grpo_project/checkpointing.py": "4de03efab49f3eaf7b0156668c8da1ab4d5bc2050e6d6233bbfbfc0e25928dd7",
+    "inference_source/grpo_project/cli.py": "ffa2d08dd88ddf04c73e7a7732b7ac213f74691d9849951b2b2c07bd26817255",
+    "inference_source/grpo_project/compliance.py": "981ced14dfd33ff73eedebd01667bb558de3dc7d445f06f74c507249b4f8c92f",
+    "inference_source/grpo_project/config.py": "53b446008e76a7f368ecdce8b92f13ef7166f6d154b451b75872507550aeafe9",
+    "inference_source/grpo_project/data.py": "935da90f8ce80aa6af7c2f3ca31f6861680a94ffdf63a082c83b4304cbd9eeb3",
+    "inference_source/grpo_project/evaluate.py": "a98f268d222c343ca8f66a0ac4cb4ee59f89098ed150ecec4611867e573e2fe4",
+    "inference_source/grpo_project/mining.py": "40ddc71cfea99bfb24c0cf351a0f908cd2da9bf32a1e392aeb3a71371d2be74f",
+    "inference_source/grpo_project/modeling.py": "d7e9c90fb9280f6a83de9f0cc4be1cd13dac4742c2ada05931f694dd70c6fbe0",
+    "inference_source/grpo_project/predict.py": "eb0e7e98472d752d51f48e34a260f714e5e20079be27fbf9be195fa1dfc2e273",
+    "inference_source/grpo_project/process_rewards.py": "f49d4d659c510ffec83aa4f8745bc768c958c4971e9b9d7ac171c2321238fdc6",
+    "inference_source/grpo_project/prompting.py": "55d20af9222ae5f9dafec7326122d37e127894141e99d340550928ead75d1969",
+    "inference_source/grpo_project/rank_expansion.py": "6befe7b33f36189800eb0b95062086b81043cee3e6aa34bd877e47004a25ac8c",
+    "inference_source/grpo_project/reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+    "inference_source/grpo_project/sampling.py": "5d801ec532017408bd5b9e5859e84eb61692991855051915017dbf74ea14d810",
+    "inference_source/grpo_project/sft.py": "122b38e36deffef4d1f1babcd1a53921a84d133b8836e2b79ebb13ca7fddd0db",
+    "inference_source/grpo_project/submission.py": "8839afe76a5f775ca393d96f5f39fe1da12f5f6c0a2b90d438c420593762d2aa",
+    "inference_source/grpo_project/tracking.py": "3da125e2ad1b1278e82fed7d089e789df1dcda0c7d97fa352b62df81393aa62c",
+    "inference_source/grpo_project/train.py": "a6bfd2c8df0b9952360273f9d1343a8eefa16f8f59594e84eb5bee62072348bd",
+    "inference_source/grpo_project/training_prefixes.py": "50b7ca3e1856bfbd56674104d8e583fc0e80c33b0123428db96598fc7b633f2a",
+    "inference_source/grpo_project/training_rewards.py": "0236fbe0aa52c162554e60cc352975e0aa7b889cd60cc16fadbcf2dcec255360",
+    "inference_source/grpo_project/utils.py": "460b04fdda39a4bbfa7bf800bfa636d6c5ebe72fcee3cd93aec3a51c3ff63815",
+    "manifest.json": "30314edcc2490ddc005efdb2ef67feb8b3798bf22e6784d331db74d4050b53f0",
+    "official_validation/completions.jsonl": "c75d83593ec877f68bae4505edf56119ea7d9207e8945a53bf40c10d4c872b50",
+    "official_validation/metadata.json": "99830bdd6dbebdbd2e5d93ac44d9180b67a8898f6db713ff8112d72bcf98cbbf",
+    "official_validation/predictions.csv": "2b77f58c0da7f62cec442ee983ae0160e3bfb3c9e164c65776c8507ee71f1a7e",
+    "provenance/E167_TRAIN_v4_metrics.json": "94e3c2131877069799371ce17ecbd10dc343a80ccde6853542b4fb847f016a33",
+    "provenance/E167_summary.json": "5732001370c48829d43db21b7b1e9888b193cc02c19617ae2e9646561f107262",
+    "provenance/completion.json": "05edd16c0bf9f5b662598b96597c90e84c36574d2f57ea44fc693c547df4d64a",
+    "provenance/failed_independent_confirmation.json": "206bcccd9444dd8bd0a02c9112311ea04ba281ed12139651b57100604cc783bb",
+    "provenance/historical_candidate_review_20261205.json": "263867820b141d0edde39db2ab22926b9ffdc7d92a836e79e9c16d61d377115c",
+    "provenance/identity.json": "4fbccfd82f2f57e3c589475bb67eb9383d7852a3f058762fbbc969120559eb39",
+    "provenance/research_backup_50.local_verification.json": "5753b85bf9fb34716c29ea4af1d551cc56d2a98c5f4b8a050078f142f2972e75",
+    "provenance/statecopy_v4_confirmation.json": "b3a292296e26ab412e01fc55458208416d5c4d4bae8c5cad1154e8b7cdd1d117",
+    "provenance/summary.json": "3a1e6f77083c3c789a30857b03603a51ff7af163bc784ab6ccc50dc7f8b379d2",
+    "public_result.json": "607b33ac3a399a9ec929fb9741c9a2abe83655f0d29de327ac5bb181cba94689",
+    "pyproject.toml": "378ce283a273ff4c94935f36c9d345a501ddff2fd4d31b7cb6928ab4bb63aeb0",
+    "requirements-lock.txt": "e570c3f517dea9cf7e743f3f4c0a72007277903bdd11d373348fcde6a522e2f7",
+    "requirements.txt": "30c6678b86708b6611744ad73a93185c93ffac872432686a76c3ae3c36977508",
+    "run_inference.py": "272fc6e70b1636336f08fc5bfaa21bd71befdecad200e7cd68e346d825d3b5cb",
+    "submission_E161_standalone.csv": "7369b2651eb0bcaa64a933c2208df179a40fa54773514579690df08cbd6c6e17",
+    "validation.json": "38cae69df47b898f44c414010509b64d517d26e6184ea6a9ae78fb935c94bcb9"
+  },
+  "name": "V10_E161_COMPLEMENT",
+  "policy": "Frozen candidate; all later experiments and candidates use different paths. No Kaggle upload.",
+  "validation": {
+    "all": {
+      "accuracy": 0.98,
+      "correct": 294,
+      "count": 300
+    },
+    "completion_length": {
+      "max": 126,
+      "mean": 49.233333333333334,
+      "min": 15
+    },
+    "easy": {
+      "accuracy": 1.0,
+      "correct": 100,
+      "count": 100
+    },
+    "hard": {
+      "accuracy": 0.94,
+      "correct": 94,
+      "count": 100
+    },
+    "invalid_answer_rate": 0.0,
+    "medium": {
+      "accuracy": 1.0,
+      "correct": 100,
+      "count": 100
+    }
+  }
+}

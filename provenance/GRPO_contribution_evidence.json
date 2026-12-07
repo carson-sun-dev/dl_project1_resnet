@@ -1,0 +1,9 @@
+{
+  "CONT_adapter_sha256": "bf29de416ff4666cbd92c33a93a587082045f1199e108a904a41995215a15a98",
+  "GRPO_adapter_sha256": "bf29de416ff4666cbd92c33a93a587082045f1199e108a904a41995215a15a98",
+  "byte_identical": true,
+  "GRPO_zero_variance_group_fraction": 1.0,
+  "beta": 0.0,
+  "SFT_only_official_evaluation": "Fresh SFT measured once for reporting Dec7:292/300,easy100,medium100,hard92,zero invalid; see evidence/full1800_fresh_SFT_validation.json. CONT not separately evaluated; finalGRPO295/300 unchanged.",
+  "comparison_limit": "Fresh SFT and final evaluation use saved stage seeds and different hardware. No isolated causal estimate; byte-identical CONT/GRPO provides no demonstrated RL gain."
+}

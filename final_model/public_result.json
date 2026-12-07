@@ -1,0 +1,10 @@
+{
+  "source": "User reported December5,2026; not independently verified",
+  "score": 1.0,
+  "correct": 180,
+  "public_questions": 180,
+  "designation": "Best observed public submission",
+  "private_score": null,
+  "private_generalization": "Unknown; public180/180 is not evidence of perfect hidden/private generalization",
+  "use": "Preservation/reporting only; no leaderboard-driven optimization"
+}

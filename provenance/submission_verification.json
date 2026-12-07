@@ -1,0 +1,114 @@
+{
+  "csv_sha256": "369caf08a25f7b00dec29b4b2b206dc5d17fd9028eccfbf0961ca9e71547bdfa",
+  "invalid_answer_rate": 0.0,
+  "metadata": {
+    "adapter_sha256": "bf29de416ff4666cbd92c33a93a587082045f1199e108a904a41995215a15a98",
+    "config": {
+      "checkpoint_steps": 25,
+      "experiment": "C100_FULL1800_20261205_GRPO",
+      "inference": {
+        "batch_size": 16,
+        "do_sample": false,
+        "max_new_tokens": 128,
+        "num_beams": 1,
+        "num_return_sequences": 1,
+        "parser": "official",
+        "prompt": "complement100_v1"
+      },
+      "kind": "train",
+      "lora": {
+        "alpha": 16,
+        "alpha_pattern": {
+          "down_proj": 2,
+          "gate_proj": 2,
+          "up_proj": 2
+        },
+        "dropout": 0.0,
+        "rank": 8,
+        "rank_pattern": {
+          "down_proj": 1,
+          "gate_proj": 1,
+          "up_proj": 1
+        },
+        "targets": [
+          "q_proj",
+          "v_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ]
+      },
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "reward": "official",
+      "seed": 1063,
+      "train_selection": {
+        "path": "experiments/C100_FULL1800_20261205_replay.json",
+        "sha256": "db285f43712d0819eaf046b1f1f9ead6126f3824fac32ad22a094fcedea88b4a"
+      },
+      "training": {
+        "beta": 0.0,
+        "gradient_accumulation_steps": 8,
+        "gradient_checkpointing": false,
+        "gradient_checkpointing_kwargs": {
+          "use_reentrant": false
+        },
+        "learning_rate": 1e-05,
+        "logging_steps": 5,
+        "loss_type": "grpo",
+        "max_completion_length": 128,
+        "max_prompt_length": 256,
+        "max_steps": 150,
+        "num_generations": 16,
+        "num_iterations": 1,
+        "per_device_train_batch_size": 8,
+        "remove_unused_columns": false,
+        "report_to": "none",
+        "save_strategy": "no",
+        "temperature": 0.7,
+        "top_k": null,
+        "top_p": 1.0,
+        "use_vllm": false
+      },
+      "warm_start": "runs/C100_FULL1800_20261205_CONT/adapter"
+    },
+    "config_hash": "0ef715e282d5356af20d3b8aa48e45b48607bf0e1a22bf43a0b60124630a1d10",
+    "csv_sha256": "369caf08a25f7b00dec29b4b2b206dc5d17fd9028eccfbf0961ca9e71547bdfa",
+    "single_greedy_completion": true,
+    "source": {
+      "dependency_lock": "e570c3f517dea9cf7e743f3f4c0a72007277903bdd11d373348fcde6a522e2f7",
+      "package": {
+        "__init__.py": "cd7360c59a5f735df7b4e3f37de59861ddab5ca5f83aa3904d71b366268a9377",
+        "__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+        "arithmetic_progress.py": "000a9ef5fb1312d45827821a0c2f9937f50069b7e138c8099a4a60f552ca211e",
+        "checkpointing.py": "4de03efab49f3eaf7b0156668c8da1ab4d5bc2050e6d6233bbfbfc0e25928dd7",
+        "cli.py": "ffa2d08dd88ddf04c73e7a7732b7ac213f74691d9849951b2b2c07bd26817255",
+        "compliance.py": "981ced14dfd33ff73eedebd01667bb558de3dc7d445f06f74c507249b4f8c92f",
+        "config.py": "53b446008e76a7f368ecdce8b92f13ef7166f6d154b451b75872507550aeafe9",
+        "data.py": "935da90f8ce80aa6af7c2f3ca31f6861680a94ffdf63a082c83b4304cbd9eeb3",
+        "evaluate.py": "a98f268d222c343ca8f66a0ac4cb4ee59f89098ed150ecec4611867e573e2fe4",
+        "mining.py": "40ddc71cfea99bfb24c0cf351a0f908cd2da9bf32a1e392aeb3a71371d2be74f",
+        "modeling.py": "d7e9c90fb9280f6a83de9f0cc4be1cd13dac4742c2ada05931f694dd70c6fbe0",
+        "predict.py": "eb0e7e98472d752d51f48e34a260f714e5e20079be27fbf9be195fa1dfc2e273",
+        "process_rewards.py": "f49d4d659c510ffec83aa4f8745bc768c958c4971e9b9d7ac171c2321238fdc6",
+        "prompting.py": "55d20af9222ae5f9dafec7326122d37e127894141e99d340550928ead75d1969",
+        "rank_expansion.py": "6befe7b33f36189800eb0b95062086b81043cee3e6aa34bd877e47004a25ac8c",
+        "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+        "sampling.py": "5d801ec532017408bd5b9e5859e84eb61692991855051915017dbf74ea14d810",
+        "sft.py": "122b38e36deffef4d1f1babcd1a53921a84d133b8836e2b79ebb13ca7fddd0db",
+        "submission.py": "8839afe76a5f775ca393d96f5f39fe1da12f5f6c0a2b90d438c420593762d2aa",
+        "tracking.py": "3da125e2ad1b1278e82fed7d089e789df1dcda0c7d97fa352b62df81393aa62c",
+        "train.py": "a6bfd2c8df0b9952360273f9d1343a8eefa16f8f59594e84eb5bee62072348bd",
+        "training_prefixes.py": "50b7ca3e1856bfbd56674104d8e583fc0e80c33b0123428db96598fc7b633f2a",
+        "training_rewards.py": "0236fbe0aa52c162554e60cc352975e0aa7b889cd60cc16fadbcf2dcec255360",
+        "utils.py": "460b04fdda39a4bbfa7bf800bfa636d6c5ebe72fcee3cd93aec3a51c3ff63815"
+      },
+      "pyproject": "378ce283a273ff4c94935f36c9d345a501ddff2fd4d31b7cb6928ab4bb63aeb0",
+      "requirements": "30c6678b86708b6611744ad73a93185c93ffac872432686a76c3ae3c36977508"
+    },
+    "traces_sha256": "bcfb1cc8585c40ae25fbfe496fbfb977d5f922ba9748f81066360d1f1f77618a"
+  },
+  "rows": 600,
+  "traces_sha256": "bcfb1cc8585c40ae25fbfe496fbfb977d5f922ba9748f81066360d1f1f77618a",
+  "valid": true
+}

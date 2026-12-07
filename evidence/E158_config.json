@@ -1,0 +1,73 @@
+{
+  "checkpoint_steps": 25,
+  "experiment": "E158_COMPLEMENT100_GRPO",
+  "inference": {
+    "batch_size": 16,
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "parser": "official",
+    "prompt": "complement100_v1"
+  },
+  "kind": "train",
+  "lora": {
+    "alpha": 16,
+    "alpha_pattern": {
+      "down_proj": 2,
+      "gate_proj": 2,
+      "up_proj": 2
+    },
+    "dropout": 0.0,
+    "rank": 8,
+    "rank_pattern": {
+      "down_proj": 1,
+      "gate_proj": 1,
+      "up_proj": 1
+    },
+    "targets": [
+      "q_proj",
+      "v_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "reward": "official",
+  "seed": 848,
+  "train_holdout": {
+    "path": "experiments/train_holdout_v3.json",
+    "sha256": "0a5e1114d75e2d886fe9c0c2e792bfdeb1af1d43f4fc5e2441342a5af3607f3f"
+  },
+  "train_selection": {
+    "path": "experiments/train_process_replay_v3.json",
+    "sha256": "4ab9ee3ff8e6b455d7e6fadc39bfd47f971ecc0fe81b31b9b814b5829f50be0b"
+  },
+  "training": {
+    "beta": 0.0,
+    "gradient_accumulation_steps": 8,
+    "gradient_checkpointing": false,
+    "gradient_checkpointing_kwargs": {
+      "use_reentrant": false
+    },
+    "learning_rate": 1e-05,
+    "logging_steps": 5,
+    "loss_type": "grpo",
+    "max_completion_length": 128,
+    "max_prompt_length": 256,
+    "max_steps": 150,
+    "num_generations": 16,
+    "num_iterations": 1,
+    "per_device_train_batch_size": 8,
+    "remove_unused_columns": false,
+    "report_to": "none",
+    "save_strategy": "no",
+    "temperature": 0.7,
+    "top_k": null,
+    "top_p": 1.0,
+    "use_vllm": false
+  },
+  "warm_start": "runs/E157_remote/adapter"
+}

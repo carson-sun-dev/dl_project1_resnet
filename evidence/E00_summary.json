@@ -1,0 +1,69 @@
+{
+  "checkpoint_resume_history": "events.jsonl",
+  "completion_length": null,
+  "config_hash": "eff35bad9bcdd4f349867cddbeb27a860593c15cab245085b5382323af2a004d",
+  "evaluation_peak_allocated_gib": 0.9646401405334473,
+  "evaluation_wall_seconds": 25.0,
+  "experiment": "E00",
+  "git": {
+    "commit": null,
+    "status": "?? .gitignore\n?? AGENTS.md\n?? IMPLEMENTATION_PLAN.md\n?? README.md\n?? configs/\n?? docs/\n?? experiments/\n?? official/\n?? pyproject.toml\n?? requirements-dev.txt\n?? requirements-lock.txt\n?? requirements.txt\n?? scripts/\n?? src/\n?? tests/"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "invalid_answer_rate": 0.0033333333333333335,
+  "peak_allocated_gib": 0.9646401405334473,
+  "reward_history": [],
+  "seed": 42,
+  "software_versions": {
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.2.6",
+    "peft": "0.15.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.21.4",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.52.4",
+    "trl": "0.18.1"
+  },
+  "status": "complete",
+  "trainable_parameters": 0,
+  "training_data_coverage": 0.0,
+  "training_invalid_answer_rate": null,
+  "training_wall_seconds": 0.0,
+  "unique_training_questions_seen": 0,
+  "validation": {
+    "all": {
+      "accuracy": 0.4633333333333333,
+      "correct": 139,
+      "count": 300
+    },
+    "completion_length": {
+      "max": 64,
+      "mean": 6.72,
+      "min": 5
+    },
+    "easy": {
+      "accuracy": 0.95,
+      "correct": 95,
+      "count": 100
+    },
+    "hard": {
+      "accuracy": 0.03,
+      "correct": 3,
+      "count": 100
+    },
+    "invalid_answer_rate": 0.0033333333333333335,
+    "medium": {
+      "accuracy": 0.41,
+      "correct": 41,
+      "count": 100
+    }
+  },
+  "validation_completion_length": {
+    "max": 64,
+    "mean": 6.72,
+    "min": 5
+  },
+  "zero_variance_group_fraction": null
+}

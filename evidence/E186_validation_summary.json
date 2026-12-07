@@ -1,0 +1,68 @@
+{
+  "checkpoint_resume_history": "events.jsonl",
+  "completion_length": null,
+  "config_hash": "71b16851651915dd63b2baa59a84f7e0503ea9e46df363eba8a293a7048bf69b",
+  "evaluation_peak_allocated_gib": 1.269735336303711,
+  "evaluation_wall_seconds": 82.875,
+  "experiment": "E186_UNIFIED_GRPO",
+  "git": {
+    "commit": null,
+    "status": "?? .gitattributes\n?? .gitignore\n?? AGENTS.md\n?? IMPLEMENTATION_PLAN.md\n?? README.md\n?? configs/\n?? docs/\n?? experiments/\n?? final_artifacts/\n?? official/\n?? pyproject.toml\n?? requirements-dev.txt\n?? requirements-lock.txt\n?? requirements.txt\n?? scripts/\n?? src/\n?? submission_V6_E77_9700.csv\n?? submission_V7_E120_9867.csv\n?? submission_V8_E135_9867.csv\n?? tests/"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "invalid_answer_rate": 0.0,
+  "reward_history": [],
+  "seed": 1063,
+  "software_versions": {
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.2.6",
+    "peft": "0.15.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.21.4",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.52.4",
+    "trl": "0.18.1"
+  },
+  "status": "complete",
+  "trainable_parameters": 0,
+  "training_data_coverage": 0.0,
+  "training_invalid_answer_rate": null,
+  "training_wall_seconds": 0.0,
+  "unique_training_questions_seen": 0,
+  "validation": {
+    "all": {
+      "accuracy": 0.98,
+      "correct": 294,
+      "count": 300
+    },
+    "completion_length": {
+      "max": 126,
+      "mean": 60.70333333333333,
+      "min": 15
+    },
+    "easy": {
+      "accuracy": 1.0,
+      "correct": 100,
+      "count": 100
+    },
+    "hard": {
+      "accuracy": 0.94,
+      "correct": 94,
+      "count": 100
+    },
+    "invalid_answer_rate": 0.0,
+    "medium": {
+      "accuracy": 1.0,
+      "correct": 100,
+      "count": 100
+    }
+  },
+  "validation_completion_length": {
+    "max": 126,
+    "mean": 60.70333333333333,
+    "min": 15
+  },
+  "zero_variance_group_fraction": null
+}

@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "validation": {
+    "all": {
+      "correct": 292,
+      "count": 300,
+      "accuracy": 0.9733333333333334
+    },
+    "easy": {
+      "correct": 100,
+      "count": 100,
+      "accuracy": 1.0
+    },
+    "medium": {
+      "correct": 100,
+      "count": 100,
+      "accuracy": 1.0
+    },
+    "hard": {
+      "correct": 92,
+      "count": 100,
+      "accuracy": 0.92
+    },
+    "invalid_answer_rate": 0.0,
+    "completion_length": {
+      "mean": 49.22666666666667,
+      "min": 15,
+      "max": 126
+    }
+  },
+  "evaluation_wall_seconds": 117.31299999984913,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "adapter_sha256": "a13eb6f128fbb0b25c9870c6698a214da1767948265efc93bb22c240dd3747ad",
+  "protected_files_unchanged": 85,
+  "inference_passes": 1,
+  "model_selection": false,
+  "TEST_inference": false,
+  "training": false,
+  "uploaded": false,
+  "seed": 847,
+  "inference": {
+    "batch_size": 16,
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "parser": "official",
+    "prompt": "complement100_v1"
+  },
+  "software_versions": {
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.2.6",
+    "peft": "0.15.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.21.4",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.52.4",
+    "trl": "0.18.1"
+  },
+  "peak_allocated_gib": 1.2526922225952148,
+  "trainable_parameters_during_training": 955392,
+  "trainable_parameters_during_evaluation": 0,
+  "csv_sha256": "8966fdb0f67a09a0ef2f87ca248a38d44f3df35ae8e47de5a2d1ce9ceb98ec99",
+  "traces_sha256": "6214d70636e958a4c67a4530f6fe01d412aafe9cd7fc7fac020815b4f975d00c",
+  "date": "2026-12-07",
+  "scope": "Reporting only; saved endpoint; one official validation pass; no selection",
+  "private_raw_export": "Preserved in private development workspace; not redistributed"
+}

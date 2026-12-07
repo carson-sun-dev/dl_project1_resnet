@@ -1,0 +1,75 @@
+{
+  "authorization": "User authorizes exactly one standalone Complement100 Full1800 final GRPO TEST run; no upload, prediction editing, or TEST-based optimization",
+  "config": {
+    "checkpoint_steps": 25,
+    "experiment": "C100_FULL1800_20261205_GRPO",
+    "inference": {
+      "batch_size": 16,
+      "do_sample": false,
+      "max_new_tokens": 128,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "parser": "official",
+      "prompt": "complement100_v1"
+    },
+    "kind": "train",
+    "lora": {
+      "alpha": 16,
+      "alpha_pattern": {
+        "down_proj": 2,
+        "gate_proj": 2,
+        "up_proj": 2
+      },
+      "dropout": 0.0,
+      "rank": 8,
+      "rank_pattern": {
+        "down_proj": 1,
+        "gate_proj": 1,
+        "up_proj": 1
+      },
+      "targets": [
+        "q_proj",
+        "v_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "reward": "official",
+    "seed": 1063,
+    "train_selection": {
+      "path": "experiments/C100_FULL1800_20261205_replay.json",
+      "sha256": "db285f43712d0819eaf046b1f1f9ead6126f3824fac32ad22a094fcedea88b4a"
+    },
+    "training": {
+      "beta": 0.0,
+      "gradient_accumulation_steps": 8,
+      "gradient_checkpointing": false,
+      "gradient_checkpointing_kwargs": {
+        "use_reentrant": false
+      },
+      "learning_rate": 1e-05,
+      "logging_steps": 5,
+      "loss_type": "grpo",
+      "max_completion_length": 128,
+      "max_prompt_length": 256,
+      "max_steps": 150,
+      "num_generations": 16,
+      "num_iterations": 1,
+      "per_device_train_batch_size": 8,
+      "remove_unused_columns": false,
+      "report_to": "none",
+      "save_strategy": "no",
+      "temperature": 0.7,
+      "top_k": null,
+      "top_p": 1.0,
+      "use_vllm": false
+    },
+    "warm_start": "runs/C100_FULL1800_20261205_CONT/adapter"
+  },
+  "adapter_sha256": "bf29de416ff4666cbd92c33a93a587082045f1199e108a904a41995215a15a98",
+  "script_sha256": "c27cc60ae937473d010a0a5e679f42baf3bd9f478233b7b1905b85bae71198b8",
+  "started_unix": 1796484946.7905114
+}

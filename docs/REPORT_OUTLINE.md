@@ -1,0 +1,35 @@
+# Evidence-based report outline — maximum8pages including figures/references
+
+The revised eight-page PDF is complete locally as reports/Project2_Final_Report_Revised.pdf. This outline remains supporting material, not an uploaded report. The PDF is withheld from the public payload pending validation-excerpt clearance. Requirements checked against supplied project2.pdf pages1–4. Confirmed team(max3):Xiangchen Han; Kaishuai Sun; Shaohan Yang. Planned page1 URL:https://github.com/KevinHxc/dl_project2_grpo; verify public accessibility only after competition-specific code-sharing permissions are confirmed and a public visibility change is authorized, before final submission. Competition deadline December13,2026 11:59pmET; report December15,2026 11:59pmET; every member uploads their own copy to Brightspace.
+
+## Page1 — team, public repository link, overview and findings
+Team: Xiangchen Han; Kaishuai Sun; Shaohan Yang. GitHub:https://github.com/KevinHxc/dl_project2_grpo (private repository; public release blocked pending code-sharing permissions). Explain constrained arithmetic adaptation of frozen Qwen2.5-0.5B-Instruct under1M trainables. Final user-reported Kaggle public1.00000(180/180),private pending; validation295/300(98.33%),not perfect. Scope public result as180examples,not proof of private/fresh-question generalization. Preserve earlier failed confirmation and lower validation results.
+
+## Page2 — method/data and verified self-generated training traces
+Only1800officialTRAIN. Frozen own allowed-model teachers;1141existing fully verified traces plus a singleG8/T0.8/seed841 pass over59missing TRAIN rows produced59more. Total1200non-easy traces;600easy native provided-label targets. Boolean training-only verifier selects unchanged own completions; no external LLM teacher,generated problems,corrected numerical targets or inference solver. Describe Complement100 numeric working and the distinction between constrained TRAIN collection versus unconstrained greedy inference. Cite LoRA,GRPO,Qwen,TRL/PEFT and supplied starter. Source:evidence/final_*_config.json, privately preserved targets.jsonl, and provenance/collector_helpers_manifest.json. Corpus and original starter files are withheld; see DATA_REDISTRIBUTION_AUDIT.md.
+
+## Page3 — training and GRPO explanation
+LoRA q/v r8 alpha16;gate/up/down r1 alpha2 across24layers;240LoRA tensors,955392actual trainables;original base frozen. FreshSFT675updates/3epochs/LR2e-4/seed847 -> FULL paired-view continuation1350updates/3epochs/LR5e-5/seed1062 -> GRPO150updates/LR1e-5/G16/T0.7/beta0/seed1063. Explain group reward mean/std advantages,clipping and absence of a learned critic;official reward1/.1/0. Health5/checkpoint verification/resume preserved. All3600FULL views are paired exposures of1800original rows,not additional labeled questions.
+
+## Page4 — quantitative results and SFT/GRPO contribution
+| Model | Overall/300 | Easy/100 | Medium/100 | Hard/100 | Trainables |
+|---|---:|---:|---:|---:|---:|
+| Frozen base E00 |139(46.33%)|95|41|3|0|
+| Supplied-recipe GRPO E01 |140(46.67%)|96|41|3|540672|
+| Historical E185 SFT continuation |294(98.00%)|100|100|94|955392|
+| Historical E186 GRPO child |294(98.00%)|100|100|94|955392|
+| Full1800 Fresh SFT (reporting-only) |292(97.33%)|100|100|92|955392|
+| Final Full1800 GRPO |295(98.33%)|100|100|95|955392|
+E00/E01 used starter-style64token inference;final uses fixedComplement100128token inference. These end-to-end results do not isolate every changed factor. Historical SFT/GRPO pair supplies measured SFT-only comparison,separate from the new292/300 full-refit Fresh SFT measurement. Full1800 Fresh SFT was measured once for reporting on Dec7 (saved seed847/config, zero invalid,117.313s on localRTX5070Laptop); no selection followed. Full-refit CONT was not separately evaluated. Its adapter SHA equals finalGRPO SHA,allGRPO group reward variance=0,beta0:report no demonstrated RL accuracy gain and no fabricated SFT-only score. Figure:figures/final_grpo_rewards.png. Source:all evidence/*.json,provenance/GRPO_contribution_evidence.json.
+
+## Page5 — controlled variation and lessons
+Use saved E158 versusE164: same D26targets,seeds847/848,training dose and955392budget; q/v r8 versus q/k/v/o r4,MLP r1 unchanged. TRAIN-v3 scores353/360 versus354/360;E158 easy120/120,medium118/120,hard115/120;E164 easy120/120,medium120/120,hard114/120. Preserve predeclared gate failure(E164 needed356/+3). One answer is weak evidence;no official validation supplied for this paired TRAIN comparison. Later standalone E164 official288/300 is a separate measurement and should not be relabeled as the original controlled endpoint. State the teacher/student split exclusions and selection bias. Explain why acquisition yield,reward saturation and aggregate scores do not establish learned arithmetic mechanisms.
+
+## Page6 — successes/failures and limitations
+Use privately preserved saved official validation examples (withheld from the public payload);no generated/repaired answers. Include one success and one failure with original expression,provided label,prediction,and short own completion. Discuss copy/binding and arithmetic errors as observations,not unsupported causal claims. Validation has been repeatedly consulted;full1800TRAIN retires oldv3/v4 holdouts. Historical E167 confirmation356/360 failed retention3>1;Uniform confirmation352/360 also failed. Keep those facts despite public improvements. Private70% remains unknown;no TEST error analysis or leaderboard-driven retraining.
+
+## Page7 — compute, reproducibility and deliverables
+RTX4090:stages129.351/250.690/492.788s,total872.828s(14.55min) of training;peaks6.265/6.265/6.850GiB;official validation42.301s. E01 training324.796s onRTX5070Laptop,1.183GiB peak. Final600-row TEST export167.836s onRTX5070Laptop,zero invalid,one greedy pass<=128,one fixed prompt/parser. Distinguish training time from environment restore,collection,backup and interruptions. Include final adapter/direct GitHub path,submission.csv,exact original script and portable entry point;all hashes in RELEASE_MANIFEST.json. Mention original source/import/provenance wiring failures honestly where relevant,not as extra model experiments. Reproduction requires course archives and allowed public base weights.
+
+## Page8 — citations and final checklist
+Use docs/REFERENCES.md,retain external-code notices and Project1 provenance. Explicitly acknowledge OpenAI Codex for engineering/documentation assistance,not teacher/reward/inference supervision. Cite original course starter and pinned TRL/PEFT/Transformers. Include final official Kaggle/private score only when actually available. Final check:<=8pages including every table/figure/citation;page1publicGitHub;team names;overall/per-difficulty metrics/counts;SFT-only qualification;GRPO explanation/contribution;controlled variation;reward plot;success/failure examples;trainable count;GPU/time;public final adapter link;CSV;exact inference script;each member Brightspace upload.

@@ -1,0 +1,3 @@
+# Every reviewed payload byte is bound by RELEASE_MANIFEST.json.
+# Preserve source snapshots and original line endings across Windows/Linux.
+* -text

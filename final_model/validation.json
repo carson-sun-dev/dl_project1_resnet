@@ -1,0 +1,28 @@
+{
+  "all": {
+    "accuracy": 0.9833333333333333,
+    "correct": 295,
+    "count": 300
+  },
+  "completion_length": {
+    "max": 126,
+    "mean": 49.22666666666667,
+    "min": 15
+  },
+  "easy": {
+    "accuracy": 1.0,
+    "correct": 100,
+    "count": 100
+  },
+  "hard": {
+    "accuracy": 0.95,
+    "correct": 95,
+    "count": 100
+  },
+  "invalid_answer_rate": 0.0,
+  "medium": {
+    "accuracy": 1.0,
+    "correct": 100,
+    "count": 100
+  }
+}

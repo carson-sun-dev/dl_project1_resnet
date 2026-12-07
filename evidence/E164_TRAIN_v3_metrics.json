@@ -1,0 +1,79 @@
+{
+  "completions_sha256": "b2b56b6dda5203da19b31decc6d4a28564d7c48b663090e3e5a1dc9e524eb05b",
+  "holdout_manifest_sha256": "0a5e1114d75e2d886fe9c0c2e792bfdeb1af1d43f4fc5e2441342a5af3607f3f",
+  "limitation": "Excluded from this fresh lineage; earlier project models may have used these TRAIN rows.",
+  "metrics": {
+    "all": {
+      "accuracy": 0.9833333333333333,
+      "correct": 354,
+      "count": 360,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "easy": {
+      "accuracy": 1.0,
+      "correct": 120,
+      "count": 120,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "easy_add": {
+      "accuracy": 1.0,
+      "correct": 60,
+      "count": 60,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "easy_subtract": {
+      "accuracy": 1.0,
+      "correct": 60,
+      "count": 60,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "hard": {
+      "accuracy": 0.95,
+      "correct": 114,
+      "count": 120,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "hard_mixed": {
+      "accuracy": 0.9,
+      "correct": 54,
+      "count": 60,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "hard_parenthesized": {
+      "accuracy": 1.0,
+      "correct": 60,
+      "count": 60,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "medium": {
+      "accuracy": 1.0,
+      "correct": 120,
+      "count": 120,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "medium_multiply": {
+      "accuracy": 1.0,
+      "correct": 60,
+      "count": 60,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    },
+    "medium_precedence": {
+      "accuracy": 1.0,
+      "correct": 60,
+      "count": 60,
+      "invalid": 0,
+      "invalid_answer_rate": 0.0
+    }
+  },
+  "role": "heldout_original_train",
+  "train_sha256": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6"
+}

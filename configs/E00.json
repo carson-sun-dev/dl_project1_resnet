@@ -1,0 +1,50 @@
+{
+  "experiment": "E00",
+  "kind": "evaluate",
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.0
+  },
+  "training": {
+    "max_steps": 150,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "num_generations": 4,
+    "max_prompt_length": 128,
+    "max_completion_length": 64,
+    "learning_rate": 2e-05,
+    "temperature": 0.9,
+    "top_p": 1.0,
+    "top_k": null,
+    "beta": 0.02,
+    "loss_type": "grpo",
+    "num_iterations": 1,
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_kwargs": {
+      "use_reentrant": false
+    },
+    "use_vllm": false,
+    "logging_steps": 5,
+    "save_strategy": "no",
+    "report_to": "none",
+    "remove_unused_columns": false
+  },
+  "inference": {
+    "max_new_tokens": 64,
+    "batch_size": 8,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "prompt": "official",
+    "parser": "official"
+  },
+  "checkpoint_steps": 25
+}

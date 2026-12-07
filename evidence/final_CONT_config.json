@@ -1,0 +1,76 @@
+{
+  "checkpoint_steps": 25,
+  "experiment": "C100_FULL1800_20261205_CONT",
+  "inference": {
+    "batch_size": 16,
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "parser": "official",
+    "prompt": "complement100_v1"
+  },
+  "kind": "sft",
+  "lora": {
+    "alpha": 16,
+    "alpha_pattern": {
+      "down_proj": 2,
+      "gate_proj": 2,
+      "up_proj": 2
+    },
+    "dropout": 0.0,
+    "rank": 8,
+    "rank_pattern": {
+      "down_proj": 1,
+      "gate_proj": 1,
+      "up_proj": 1
+    },
+    "targets": [
+      "q_proj",
+      "v_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "reward": "official",
+  "seed": 1062,
+  "sft": {
+    "accumulation_steps": 1,
+    "answer_format": "equation",
+    "batch_size": 8,
+    "epochs": 3,
+    "learning_rate": 5e-05,
+    "max_length": 512,
+    "target_views": "full_pair",
+    "trace_file": "artifacts/C100_FULL1800_20261205/targets.jsonl",
+    "trace_sha256": "7fa73dbd5ecb67753cf3b545371a42d8b8b9721eef8f244f10b1a1aff02ab737"
+  },
+  "training": {
+    "beta": 0.0,
+    "gradient_accumulation_steps": 8,
+    "gradient_checkpointing": false,
+    "gradient_checkpointing_kwargs": {
+      "use_reentrant": false
+    },
+    "learning_rate": 2e-05,
+    "logging_steps": 5,
+    "loss_type": "grpo",
+    "max_completion_length": 64,
+    "max_prompt_length": 128,
+    "max_steps": 300,
+    "num_generations": 8,
+    "num_iterations": 1,
+    "per_device_train_batch_size": 8,
+    "remove_unused_columns": false,
+    "report_to": "none",
+    "save_strategy": "no",
+    "temperature": 0.7,
+    "top_k": null,
+    "top_p": 1.0,
+    "use_vllm": false
+  },
+  "warm_start": "runs/C100_FULL1800_20261205_SFT/adapter"
+}
