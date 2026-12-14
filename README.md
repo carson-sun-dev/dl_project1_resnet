@@ -2,17 +2,21 @@
 
 Team: Xiangchen Han; Kaishuai Sun; Shaohan Yang.
 
-**Private reviewed release. Public release is on hold.** Repository:
-https://github.com/KevinHxc/dl_project2_grpo. Keep visibility **PRIVATE** until
-competition-specific code-sharing permissions are confirmed. Private hosting does
-not satisfy the course requirement for a publicly accessible repository. Read the
-[redistribution audit](docs/DATA_REDISTRIBUTION_AUDIT.md) before any visibility change.
+**Publicly published and verified on December 14, 2026.** Project 2 branch:
+https://github.com/carson-sun-dev/dl_project1_resnet/tree/project2-grpo
+
+This branch has independent Project 2 history and its own release files at the
+repository root. Project 1 remains on `main`. The branch and rendered README are
+publicly accessible without authentication. Read the
+[redistribution audit](docs/DATA_REDISTRIBUTION_AUDIT.md) for the exclusions and
+private dependencies that still apply.
 
 This repository was prepared solely from `Project2_GRPO_reviewed_20261207.zip`
 (SHA256 `72a2295e94f2ca1dbcc1130added4edb5ffeb2ace1c53a8451dd3c7891ab3565`).
-Only publication-status documentation and manifest metadata were updated for
-private hosting. Frozen model files, inference source/config and submission bytes
-are unchanged. Restricted dependencies remain excluded even from private hosting.
+The published release retains the reviewed model, inference source/config and
+submission bytes. This December 14 cleanup changes only the four publication
+documents; it does not change code, model files, predictions or experimental
+evidence. Restricted course assets and private dependencies remain excluded.
 
 Frozen **V11_C100_FULL1800** retains official validation **295/300 (98.33%)**:
 easy100/100, medium100/100, hard95/100, zero invalid. User-reported Kaggle public
@@ -43,6 +47,24 @@ an isolated causal estimate. CONT was not rerun. CONT and finalGRPO adapter SHA2
 are identical; all saved GRPO groups have zero reward variance, beta0 and zero
 logged loss/gradients. GRPO ran150updates, with **no demonstrated RL accuracy gain**.
 Historical E185/E186 both294/300 remain a separate lineage.
+
+## Verify the original reviewed snapshot
+
+`RELEASE_MANIFEST.json` records the original reviewed snapshot at commit
+`8c1b1206d8ba98c18b2a19478e355dcc2a1e1940`, including its Markdown hashes.
+The manifest remains unchanged in this documentation-only cleanup. Its full-file
+check on the updated branch will therefore flag the four edited documents.
+For the integrity check and reproduction commands below, use that original
+snapshot in a separate worktree:
+
+```bash
+git worktree add --detach ../project2-grpo-reviewed 8c1b1206d8ba98c18b2a19478e355dcc2a1e1940
+cd ../project2-grpo-reviewed
+```
+
+All non-documentation files retain their original Git blob hashes. The original
+snapshot contains historical publication wording; use this branch's current
+documentation for the public URL and publication status.
 
 ## Reproduce final inference
 
@@ -114,5 +136,6 @@ RTX4090; peaks6.265/6.265/6.850GiB. Existing final validation42.301s; existing l
 TEST export167.836s. Validation was repeatedly consulted and is not pristine.
 See [remaining blockers](docs/REPRODUCIBILITY_ISSUES.md) and
 [attribution](docs/REFERENCES.md). No repository-wide license is asserted over
-course or third-party code. Applicable permission for adapted course code remains
-a publication blocker; attribution alone does not settle it.
+course or third-party code. Public hosting does not grant permission to
+redistribute withheld course assets or override applicable upstream terms;
+attribution alone does not settle those rights.

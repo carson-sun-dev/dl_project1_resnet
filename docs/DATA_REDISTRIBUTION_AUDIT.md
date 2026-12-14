@@ -1,6 +1,10 @@
-# Local release audit — December 7, 2026
+# Release redistribution audit — status updated December 14, 2026
 
-Public release is on hold. The user authorized private hosting of this reviewed ZIP only. Keep the repository PRIVATE until competition-specific code-sharing permissions are confirmed. No excluded assets or private report are included in the private upload.
+The reviewed Project 2 branch was publicly published and verified on December 14,
+2026 at https://github.com/carson-sun-dev/dl_project1_resnet/tree/project2-grpo.
+The branch and rendered README are accessible without authentication. Publication
+does not extend permission to share the withheld course assets below. No excluded
+assets or private report are included in the public branch.
 
 ## Evidence and limits
 
@@ -28,7 +32,7 @@ terms or written permission from the material owner before sharing withheld asse
 | 600-ID replay manifest | Dataset-specific subset membership, rather than questions/answers. | Conservatively withheld; exact hash retained. |
 | `docs/VALIDATION_EXAMPLES.md` | Original validation expressions/labels plus model completions. | Withheld; aggregate results retained. |
 | Official CSVs/archives, TEST question/completion traces, caches, credentials | Already excluded from the prior public payload. | Remain excluded. |
-| Adapter, `submission.csv`, aggregate metrics/rewards, code/configs and attribution | Required result artifacts and reproducibility metadata; no raw question corpus. Source includes attributed adaptations of starter interfaces. | Retained for local review. Publication approval and applicable upstream/course-code permissions remain unresolved. |
+| Adapter, `submission.csv`, aggregate metrics/rewards, code/configs and attribution | Required result artifacts and reproducibility metadata; no raw question corpus. Source includes attributed adaptations of starter interfaces. | Published in the reviewed Project 2 branch. Withheld course assets remain excluded; public hosting does not extend their redistribution permissions. |
 
 The original ZIP and all removed bytes are preserved outside this repository in
 the private development archive. No frozen V11 release, adapter, prediction CSV,
@@ -37,6 +41,11 @@ explicit manifest; it excludes `.git`, ignored/private dependencies, and unrevie
 files. Do not publish the original unsanitized ZIP.
 
 ## Reproduction without redistributing assets
+
+For the full-file manifest check, use the original reviewed commit in a separate
+worktree as described in README.md. The manifest remains frozen; the four
+publication-document hashes differ on the updated branch. Code, model and
+experimental files remain unchanged.
 
 Independently obtain the authorized course archives. Restore the two unchanged
 parser copies using:
@@ -56,16 +65,16 @@ are ignored by Git and excluded from the publication manifest. Corpus regenerati
 is not offered as an equivalent substitute; the full teacher/collection lineage
 is not self-contained in this release.
 
-## Remaining publication decisions
+## Remaining asset-access and redistribution requirements
 
 1. Resolve course/Kaggle redistribution terms and upstream permission for
    course-derived code. Keep withheld assets private unless permission covers them.
 2. Provide graders an authorized path to the exact private training dependencies;
    public training reproduction is incomplete without them. Public inference also
    requires separately obtained original parser bytes.
-3. Private upload of the reviewed ZIP is authorized. Confirm competition-specific
-   code-sharing permissions before any public release; keep visibility PRIVATE.
-   Public accessibility is intentionally unavailable while the repository is private.
+3. Public publication and unauthenticated branch/README access were verified on
+   December 14, 2026 at the branch URL above. This documents code availability;
+   it does not grant permission to redistribute withheld datasets or dependencies.
 4. The revised report is eight pages and exists locally. Its representative
    validation excerpts are retained for grading; the PDF is **not** included in
    this publication payload. Clear those excerpts before attaching it publicly.

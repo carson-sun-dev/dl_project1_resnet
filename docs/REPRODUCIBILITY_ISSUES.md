@@ -1,11 +1,13 @@
-# Publication and reproducibility status — December 7, 2026
+# Publication and reproducibility status — December 14, 2026
 
-The reviewed release is prepared for private hosting at
-https://github.com/KevinHxc/dl_project2_grpo. Visibility must remain PRIVATE until
-competition-specific code-sharing permissions are confirmed. Public release is
-not authorized. The required public page1 URL remains incomplete while private.
-This copy derives only from the approved reviewed ZIP; no private research tree
-or excluded course assets are included.
+The Project 2 branch was publicly published and verified on December 14, 2026:
+https://github.com/carson-sun-dev/dl_project1_resnet/tree/project2-grpo
+
+The branch and rendered README are accessible without authentication. This is the
+correct Project 2 URL for the report's first page. This documentation cleanup does
+not modify the report PDF. The branch derives only from the approved reviewed ZIP;
+no private research tree or excluded course assets are included. Project 1's
+`main` branch is unchanged.
 
 The revised eight-page report is complete at
 `reports/Project2_Final_Report_Revised.pdf` in the private development workspace.
@@ -29,16 +31,26 @@ copies, replay IDs, and validation-example document are withheld. See
 [the audit](DATA_REDISTRIBUTION_AUDIT.md) for evidence and exact private restoration.
 Authorized access to the original archives and saved corpus/replay is required for
 training reproduction. Inference requires independently restored original parser
-bytes. Course-derived code still needs an applicable permission basis before
-publication; attribution is retained. Resolve applicable course/Kaggle redistribution
-terms before sharing withheld assets. No permission is inferred from silence.
+bytes. Public availability of this branch does not grant redistribution rights
+for withheld course assets or replace applicable course/Kaggle and upstream terms.
+Attribution is retained. Resolve those terms before sharing withheld assets;
+no permission is inferred from silence.
 
-The final adapter and unchanged CSV remain directly included. All publication
-hashes are in RELEASE_MANIFEST.json. The only new model execution was the authorized
-Fresh SFT validation. No TEST inference, retraining, paid resources, new research,
-or model execution occurred during private-hosting preparation. The reviewed files are prepared for authorized private upload. No clean-room training or TA inference rerun is claimed.
+The final adapter and unchanged CSV remain directly included. The original
+reviewed-file hashes are in `RELEASE_MANIFEST.json`, anchored to commit
+`8c1b1206d8ba98c18b2a19478e355dcc2a1e1940`. Because this cleanup changes only
+the four named Markdown files and leaves the manifest frozen, its full-file check
+on the documentation-updated branch will report those document hash mismatches.
+Use a separate worktree at the original commit for the integrity and reproduction
+commands, as described in the README. All other file hashes remain unchanged.
+
+The earlier authorized Fresh SFT validation is the only added model execution
+reported in the release evidence. This documentation cleanup performs no model
+execution, TEST inference, retraining, new experiments or paid-resource work.
+No clean-room training or TA inference rerun is claimed.
 
 The ledger preserves166 saved aggregate snapshots; narrative-only attempts remain
 in private history without fabricated metrics. Public1.00000(180/180) is user-reported;
 private/final score unknown. Competition: Dec13,2026 11:59pmET; report: Dec15,2026
-11:59pmET. The user authorized private upload only. Confirm competition-specific code-sharing permissions and obtain authorization before making the repository public.
+11:59pmET. Public publication is complete; access to withheld assets and the
+reproduction limitations above remain separate requirements.
